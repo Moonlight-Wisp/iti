@@ -245,7 +245,6 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 500; line-height: 1.
 .moodboard { columns: 3; column-gap: 18px; }
 .mb { break-inside: avoid; margin: 0 0 18px; }
 .mb-media {
-  position: relative; container-type: inline-size;
   border-radius: 12px; overflow: hidden; background: var(--espresso-2);
   box-shadow: 0 20px 44px rgba(23, 17, 11, 0.20);
 }
@@ -253,18 +252,10 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 500; line-height: 1.
 .mb figcaption {
   margin-top: 12px; font-family: var(--font-mono); font-size: var(--step--1);
   text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink-soft);
-  display: flex; align-items: center; gap: 10px;
 }
-.mb-word {
-  position: absolute; font-family: var(--font-display); font-weight: 600;
-  letter-spacing: 0.04em; transform: translate(-50%, -50%);
-  text-shadow: 0 1px 12px rgba(23, 17, 11, 0.28); pointer-events: none;
-}
-.mb-word--bag   { left: 50%;   top: 62%;   color: var(--bone); font-size: 13cqw; }
-.mb-word--van   { left: 62%;   top: 53%;   color: var(--bone); font-size: 8cqw; letter-spacing: 0.06em; }
-.mb-word--plate { left: 15.5%; top: 14.5%; color: #37280f;     font-size: 4.4cqw; text-shadow: none; }
-.mb-note { margin-top: 30px; color: var(--ink-soft); font-size: var(--step--1); display: flex; gap: 10px; align-items: baseline; }
-.mb-note .mono-label { color: var(--clay); }
+
+/* keep the two light blocks (moodboard + manifesto) visually distinct */
+#manifeste { border-top: 1px solid var(--line-light); }
 
 /* ============ FOOTER ============ */
 .site-footer { background: var(--espresso); color: var(--cream); padding: clamp(56px, 8vw, 90px) 0 40px; border-top: 1px solid var(--line-dark); }
