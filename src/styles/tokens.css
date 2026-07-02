@@ -1,0 +1,58 @@
+/* ============================================================
+   ÌTÌ — Design tokens
+   Editorial, espresso-dominant coffee identity.
+   ============================================================ */
+
+:root {
+  /* — Core palette — */
+  --espresso:      #17110b; /* deep near-black, warm */
+  --espresso-2:    #211812; /* raised dark surface */
+  --espresso-3:    #2c2018; /* hover / border on dark */
+  --bone:          #ece5d5; /* warm greige paper */
+  --bone-2:        #f4eee1; /* lighter paper */
+  --clay:          #c0562f; /* primary accent — terracotta */
+  --clay-deep:     #9b4022;
+  --ochre:         #d89a4a; /* secondary accent — gold */
+  --olive:         #6e6b4e; /* grounding neutral */
+
+  /* — Text — */
+  --ink:           #2a1e15; /* text on light */
+  --ink-soft:      #6a5745; /* muted text on light */
+  --cream:         #efe7d8; /* text on dark */
+  --cream-soft:    #b7a893; /* muted text on dark */
+
+  /* — Lines — */
+  --line-dark:     rgba(239, 231, 216, 0.14); /* on espresso */
+  --line-light:    rgba(42, 30, 21, 0.14);    /* on bone */
+
+  /* — Type — */
+  --font-display: "Fraunces", "Times New Roman", Georgia, serif;
+  --font-body:    "Hanken Grotesk", system-ui, -apple-system, sans-serif;
+  --font-mono:    "Space Mono", ui-monospace, "SFMono-Regular", monospace;
+
+  /* Fluid type scale */
+  --step--1: clamp(0.78rem, 0.74rem + 0.2vw, 0.88rem);
+  --step-0:  clamp(1rem, 0.95rem + 0.25vw, 1.13rem);
+  --step-1:  clamp(1.25rem, 1.15rem + 0.5vw, 1.55rem);
+  --step-2:  clamp(1.6rem, 1.4rem + 1vw, 2.2rem);
+  --step-3:  clamp(2.1rem, 1.7rem + 2vw, 3.3rem);
+  --step-4:  clamp(2.8rem, 2rem + 4vw, 5rem);
+  --step-5:  clamp(3.6rem, 2rem + 8vw, 8.5rem);
+
+  /* — Spacing rhythm (8pt) — */
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 40px;
+  --space-6: 64px;
+  --space-7: 96px;
+  --space-8: 140px;
+
+  /* — Layout — */
+  --shell: min(1200px, 100% - 48px);
+  --radius: 14px;
+
+  /* — Motion — */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur: 320ms;
+}
