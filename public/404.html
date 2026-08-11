@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#150f0a" />
+    <meta name="robots" content="noindex" />
+    <title>Page introuvable — ÌTÌ</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preload" href="/fonts/jost-var.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/ibm-plex-mono-400.woff2" as="font" type="font/woff2" crossorigin />
+    <!-- Page autonome : aucune dépendance au build, elle doit
+         s'afficher même si le reste casse. -->
+    <style>
+      @font-face { font-family: "Jost"; src: url("/fonts/jost-var.woff2") format("woff2-variations"); font-weight: 100 900; font-display: swap; }
+      @font-face { font-family: "IBM Plex Mono"; src: url("/fonts/ibm-plex-mono-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+      @font-face { font-family: "Instrument Sans"; src: url("/fonts/instrument-sans-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+
+      * { margin: 0; box-sizing: border-box; }
+      html { color-scheme: dark; }
+      ::selection { background: #d89a4a; color: #17110b; }
+      body {
+        min-height: 100svh;
+        display: flex; flex-direction: column; justify-content: center;
+        padding: 40px clamp(24px, 6vw, 96px);
+        background: #150f0a;
+        background-image: linear-gradient(180deg, #1b1310, #0d0906);
+        color: #f0e9dc;
+        font-family: "Instrument Sans", system-ui, sans-serif;
+        line-height: 1.6;
+        position: relative;
+        overflow: hidden;
+      }
+      .ember {
+        position: absolute; top: -30%; right: -10%;
+        width: 70vw; height: 90vh; pointer-events: none;
+        background: radial-gradient(closest-side, rgba(216,154,74,.13), rgba(192,86,47,.05) 55%, transparent 78%);
+      }
+      .in { position: relative; z-index: 1; max-width: 640px; }
+      .kick {
+        display: flex; align-items: center; gap: 14px;
+        font-family: "IBM Plex Mono", monospace;
+        font-size: 12px; letter-spacing: .14em; text-transform: uppercase;
+        color: #d89a4a; margin-bottom: 22px;
+      }
+      .kick i { width: 40px; height: 1px; background: rgba(216,154,74,.34); }
+      .kick b { font-weight: 400; color: #90806c; }
+      .mark {
+        font-family: "Jost", sans-serif; font-weight: 400;
+        font-size: clamp(3.5rem, 12vw, 7rem); letter-spacing: .05em;
+        line-height: .96; margin-bottom: 24px;
+      }
+      h1 {
+        font-family: "Jost", sans-serif; font-weight: 300;
+        font-size: clamp(1.5rem, 3.5vw, 2.25rem); letter-spacing: -.008em;
+        line-height: 1.25; margin-bottom: 14px;
+      }
+      p { color: #b9a992; max-width: 46ch; margin-bottom: 36px; }
+      a.back {
+        display: inline-flex; align-items: center; gap: 12px;
+        font-family: "IBM Plex Mono", monospace;
+        font-size: 12px; letter-spacing: .12em; text-transform: uppercase;
+        color: #f0e9dc; text-decoration: none;
+        border: 1px solid rgba(216,154,74,.34);
+        padding: 14px 22px;
+        transition: background 160ms cubic-bezier(.23,1,.32,1),
+                    border-color 160ms cubic-bezier(.23,1,.32,1),
+                    transform 160ms cubic-bezier(.23,1,.32,1);
+      }
+      a.back:hover { background: rgba(216,154,74,.1); border-color: #d89a4a; }
+      a.back:active { transform: scale(.97); }
+      a.back:focus-visible { outline: 2px solid #d89a4a; outline-offset: 3px; }
+      a.back span { color: #d89a4a; }
+      @media (prefers-reduced-motion: reduce) { * { transition-duration: .01ms !important; } }
+    </style>
+  </head>
+  <body>
+    <div class="ember" aria-hidden="true"></div>
+    <main class="in">
+      <p class="kick"><span>Erreur 404</span><i></i><b>Page introuvable</b></p>
+      <p class="mark" aria-hidden="true">ÌTÌ</p>
+      <h1>Il n'y a rien à cette adresse.</h1>
+      <p>
+        Le lien est peut-être ancien, ou mal recopié. La charte
+        complète tient sur une seule page — elle est juste ici.
+      </p>
+      <a class="back" href="/"><span>&larr;</span> Retour à la charte</a>
+    </main>
+  </body>
+</html>

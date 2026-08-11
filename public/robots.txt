@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://iti-delta.vercel.app/sitemap.xml

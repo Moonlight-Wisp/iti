@@ -6,18 +6,35 @@
     <meta name="theme-color" content="#150f0a" />
     <meta name="description" content="Charte de marque d'ÌTÌ, torréfacteur de café de spécialité à Abidjan : le signe, la palette, la typographie, la voix et les supports." />
 
+    <link rel="canonical" href="https://iti-delta.vercel.app/" />
+
+    <!-- Les URL absolues sont obligatoires ici : un chemin relatif
+         ne se résout pas chez les robots d'aperçu de lien. -->
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ÌTÌ" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:url" content="https://iti-delta.vercel.app/" />
     <meta property="og:title" content="ÌTÌ — Charte de marque" />
-    <meta property="og:description" content="Comment ÌTÌ s'écrit, se dessine et se parle. Sept sections, aucune approximation." />
-    <meta property="og:image" content="/moodboard/storefront.webp" />
+    <meta property="og:description" content="Comment ÌTÌ s'écrit, se dessine et se parle. Six sections, aucune approximation." />
+    <meta property="og:image" content="https://iti-delta.vercel.app/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="ÌTÌ — torréfacteur de café de spécialité. Charte de marque, version 1.0." />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ÌTÌ — Charte de marque" />
+    <meta name="twitter:description" content="Comment ÌTÌ s'écrit, se dessine et se parle. Six sections, aucune approximation." />
+    <meta name="twitter:image" content="https://iti-delta.vercel.app/og.png" />
 
     <title>ÌTÌ — Charte de marque</title>
 
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <!-- Polices servies depuis notre domaine : pas de tiers dans le
+         chemin critique. Les trois du premier écran sont préchargées. -->
+    <link rel="preload" href="/fonts/jost-var.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/instrument-sans-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/ibm-plex-mono-400.woff2" as="font" type="font/woff2" crossorigin />
 
     <link rel="stylesheet" href="/src/styles/tokens.css" />
     <link rel="stylesheet" href="/src/styles/main.css" />
@@ -109,6 +126,8 @@
       <figure class="band">
         <img
           src="/moodboard/storefront.webp"
+          srcset="/moodboard/storefront-480w.webp 480w, /moodboard/storefront-900w.webp 900w, /moodboard/storefront.webp 1536w"
+          sizes="100vw"
           alt="Façade de la boutique ÌTÌ : bois peint espresso, plaque de laiton gravée, olivier en pot."
           width="1536" height="1024" loading="lazy" decoding="async"
         />
@@ -336,6 +355,31 @@
               c'est le laiton qu'on augmente, pas le terracotta.
             </p>
           </div>
+
+          <!-- La limite mesurée de la palette, écrite noir sur blanc :
+               une charte sert à ça, pas à cacher ses angles morts. -->
+          <div class="limit">
+            <h3 class="sub-head sub-head--flush">La limite à connaître</h3>
+            <div class="limit-in">
+              <p class="limit-fig">4,1<span>:1</span></p>
+              <div>
+                <p>
+                  C'est le contraste maximal entre l'espresso et le
+                  terracotta. Le seuil d'accessibilité AA en demande
+                  4,5&nbsp;:1 pour du texte courant — la paire ne l'atteint
+                  pas, et aucun réglage ne l'y amènera.
+                </p>
+                <p>
+                  <strong>La règle :</strong> encre espresso sur terracotta
+                  uniquement en impression, ou à l'écran au-dessus de
+                  24&nbsp;px. En dessous, le texte passe sur kraft ou sur
+                  espresso. Le bandeau de sachet reste conforme parce
+                  qu'il est imprimé ; le même bandeau reproduit en petit
+                  à l'écran ne l'est pas.
+                </p>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -527,13 +571,13 @@
           <!-- Les photos -->
           <h3 class="sub-head">La marque telle qu'on la croiserait</h3>
           <div class="board">
-            <figure class="tile"><img src="/moodboard/bag.webp" alt="Sachet de café ÌTÌ Éthiopie posé sur un plateau de bois." width="1122" height="1402" loading="lazy" decoding="async" /><figcaption>Packaging</figcaption></figure>
-            <figure class="tile"><img src="/moodboard/stationery.webp" alt="Cartes de visite ÌTÌ et tampon de laiton sur papier kraft." width="1254" height="1254" loading="lazy" decoding="async" /><figcaption>Papeterie</figcaption></figure>
-            <figure class="tile"><img src="/moodboard/studio.webp" alt="Mur de l'atelier ÌTÌ : tirages encadrés, étagère de sachets kraft." width="1536" height="1024" loading="lazy" decoding="async" /><figcaption>L'atelier</figcaption></figure>
-            <figure class="tile"><img src="/moodboard/cup.webp" alt="Tasse à espresso en céramique terracotta sur lin brut." width="1536" height="1024" loading="lazy" decoding="async" /><figcaption>Le rituel</figcaption></figure>
-            <figure class="tile"><img src="/moodboard/goodies.webp" alt="Tote en coton écru, mug, pin's et carnet ÌTÌ à plat." width="1122" height="1402" loading="lazy" decoding="async" /><figcaption>Goodies</figcaption></figure>
-            <figure class="tile"><img src="/moodboard/van.webp" alt="Van de livraison ÌTÌ terracotta sur une rue pavée." width="1536" height="1024" loading="lazy" decoding="async" /><figcaption>La livraison</figcaption></figure>
-            <figure class="tile"><img src="/moodboard/brewing.webp" alt="Extraction en V60 du café ÌTÌ, vapeur au-dessus de la carafe." width="1536" height="1024" loading="lazy" decoding="async" /><figcaption>L'extraction</figcaption></figure>
+            <figure class="tile"><img src="/moodboard/bag.webp" srcset="/moodboard/bag-480w.webp 480w, /moodboard/bag-900w.webp 900w, /moodboard/bag.webp 1122w" sizes="(max-width: 640px) calc(100vw - 32px), (max-width: 900px) calc(50vw - 24px), 355px" alt="Sachet de café ÌTÌ Éthiopie posé sur un plateau de bois." width="1122" height="1402" loading="lazy" decoding="async" /><figcaption>Packaging</figcaption></figure>
+            <figure class="tile"><img src="/moodboard/stationery.webp" srcset="/moodboard/stationery-480w.webp 480w, /moodboard/stationery-900w.webp 900w, /moodboard/stationery.webp 1254w" sizes="(max-width: 640px) calc(100vw - 32px), (max-width: 900px) calc(50vw - 24px), 355px" alt="Cartes de visite ÌTÌ et tampon de laiton sur papier kraft." width="1254" height="1254" loading="lazy" decoding="async" /><figcaption>Papeterie</figcaption></figure>
+            <figure class="tile"><img src="/moodboard/studio.webp" srcset="/moodboard/studio-480w.webp 480w, /moodboard/studio-900w.webp 900w, /moodboard/studio.webp 1536w" sizes="(max-width: 640px) calc(100vw - 32px), (max-width: 900px) calc(50vw - 24px), 355px" alt="Mur de l'atelier ÌTÌ : tirages encadrés, étagère de sachets kraft." width="1536" height="1024" loading="lazy" decoding="async" /><figcaption>L'atelier</figcaption></figure>
+            <figure class="tile"><img src="/moodboard/cup.webp" srcset="/moodboard/cup-480w.webp 480w, /moodboard/cup-900w.webp 900w, /moodboard/cup.webp 1536w" sizes="(max-width: 640px) calc(100vw - 32px), (max-width: 900px) calc(50vw - 24px), 355px" alt="Tasse à espresso en céramique terracotta sur lin brut." width="1536" height="1024" loading="lazy" decoding="async" /><figcaption>Le rituel</figcaption></figure>
+            <figure class="tile"><img src="/moodboard/goodies.webp" srcset="/moodboard/goodies-480w.webp 480w, /moodboard/goodies-900w.webp 900w, /moodboard/goodies.webp 1122w" sizes="(max-width: 640px) calc(100vw - 32px), (max-width: 900px) calc(50vw - 24px), 355px" alt="Tote en coton écru, mug, pin's et carnet ÌTÌ à plat." width="1122" height="1402" loading="lazy" decoding="async" /><figcaption>Goodies</figcaption></figure>
+            <figure class="tile"><img src="/moodboard/van.webp" srcset="/moodboard/van-480w.webp 480w, /moodboard/van-900w.webp 900w, /moodboard/van.webp 1536w" sizes="(max-width: 640px) calc(100vw - 32px), (max-width: 900px) calc(50vw - 24px), 355px" alt="Van de livraison ÌTÌ terracotta sur une rue pavée." width="1536" height="1024" loading="lazy" decoding="async" /><figcaption>La livraison</figcaption></figure>
+            <figure class="tile"><img src="/moodboard/brewing.webp" srcset="/moodboard/brewing-480w.webp 480w, /moodboard/brewing-900w.webp 900w, /moodboard/brewing.webp 1536w" sizes="(max-width: 640px) calc(100vw - 32px), (max-width: 900px) calc(50vw - 24px), 355px" alt="Extraction en V60 du café ÌTÌ, vapeur au-dessus de la carafe." width="1536" height="1024" loading="lazy" decoding="async" /><figcaption>L'extraction</figcaption></figure>
           </div>
         </div>
       </section>

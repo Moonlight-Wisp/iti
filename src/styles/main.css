@@ -11,6 +11,15 @@ html {
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
   scroll-padding-top: 96px;
+  /* Barres de défilement, champs et états natifs accordés au
+     fond sombre — sans ça, le navigateur les dessine en clair. */
+  color-scheme: dark;
+}
+
+/* La sélection par défaut (bleu système) trahit le thème. */
+::selection {
+  background: var(--brass);
+  color: var(--espresso);
 }
 
 body {
@@ -708,6 +717,38 @@ h1, h2, h3 {
   max-width: 56ch;
 }
 
+/* La limite mesurée — traitée comme une règle, pas comme un aveu. */
+.limit { margin-top: clamp(48px, 6vw, 80px); }
+.limit-in {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: clamp(24px, 4vw, 56px);
+  align-items: start;
+  padding: clamp(24px, 3vw, 36px);
+  background: var(--raise);
+  border: 1px solid var(--rule);
+  border-left: 2px solid var(--clay);
+}
+.limit-fig {
+  font-family: var(--font-data);
+  font-size: clamp(2.25rem, 1.6rem + 2.4vw, 3.5rem);
+  font-weight: 500;
+  line-height: 1;
+  color: var(--clay);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.limit-fig span { color: var(--cream-3); font-weight: 400; }
+/* Scopé à la colonne de texte : sinon cette règle écrase le
+   font-size de .limit-fig, qui est aussi un <p>. */
+.limit-in > div p {
+  font-size: var(--t-sm);
+  color: var(--cream-2);
+  max-width: 62ch;
+}
+.limit-in > div p + p { margin-top: 12px; }
+.limit-in strong { color: var(--cream); font-weight: 500; }
+
 /* ═══════════ 5 · LA TYPOGRAPHIE ═══════════ */
 .faces { border-top: 1px solid var(--rule); }
 .face {
@@ -1168,10 +1209,61 @@ body.ready .mark-r { transition-delay: 220ms; }
   .dont { grid-template-columns: 1fr; }
   .foot-meta { grid-template-columns: 1fr; }
   .ratio-bar b { display: none; }
+  .limit-in { grid-template-columns: 1fr; gap: var(--s-3); }
   .cards { grid-template-columns: 1fr; }
   .card--clay { grid-column: span 1; aspect-ratio: 85 / 55; }
   .vows { grid-template-columns: 1fr; }
   .phase-sep { flex-basis: 24px; }
+}
+
+/* ═══════════ IMPRESSION ═══════════
+   Une charte de marque finit sur une table, en réunion, à côté
+   d'un BAT. Elle doit sortir de l'imprimante sans avaler une
+   cartouche de noir ni perdre ses règles. */
+@media print {
+  html { color-scheme: light; }
+  body {
+    background: #fff !important;
+    background-image: none !important;
+    color: #17110b;
+    font-size: 10.5pt;
+  }
+  body::before { display: none; }
+
+  /* Le décor de navigation n'a pas de sens sur papier. */
+  .rail, .head, .cue, .skip { display: none !important; }
+
+  .sec { padding: 14mm 0 !important; break-inside: avoid-page; }
+  .shell { width: 100%; }
+  h2, h3 { break-after: avoid-page; }
+  .sign, .vows li, .face, .mock, .tile, .logbook, .dont li { break-inside: avoid; }
+
+  /* Le texte repasse en encre sur blanc, sauf ce qui est un
+     échantillon de couleur : là, la teinte EST l'information. */
+  .sec-head h2, .creed, .hero-thesis, .mark, .vows h3,
+  .face h3, .swap-to, .foot-claim { color: #17110b !important; }
+  .sec-sub, .sign-cap, .rules li, .ratio-note,
+  .logbook-note, .tile figcaption { color: #4a3f33 !important; }
+  .phase-name, .eyebrow, .hex, .face-role, .key { color: #9b4022 !important; }
+  .phase-data, .lot dt, .foot-meta dt { color: #6b5c4b !important; }
+
+  .sign-stage, .logbook, .dont-box { background: #f6f2ea !important; border-color: #d6cbba !important; }
+  .vows li { background: transparent !important; }
+  .vows, .faces, .swap, .sub-head, .lot { border-color: #d6cbba !important; }
+
+  .scale-strip, .ratio-bar { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .chip, .ratio-bar span, .sw, .card, .bag, .bag-label { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+
+  /* Les images du moodboard alourdissent l'impression sans rien
+     ajouter à la règle : on garde les gabarits, pas les photos. */
+  .band, .board { display: none; }
+
+  a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-family: var(--font-data);
+    font-size: 8pt;
+    color: #6b5c4b;
+  }
 }
 
 /* ═══════════ MOUVEMENT RÉDUIT ═══════════ */
