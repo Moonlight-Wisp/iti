@@ -13,16 +13,24 @@ Une charte livrée en PDF se périme le jour où on la range. Celle-ci est un si
 - **Navigable plutôt qu'imprimable.** On cherche une teinte, on la trouve, on
   la copie. Pas de page 34 à faire défiler.
 - **Une section « voix » au même rang que le logo.** La plupart des chartes
-  traitent le ton de marque en annexe, alors que c'est ce qui est utilisé tous
-  les jours. Ici elle a le même poids, avec des exemples de ce qu'on écrit et
-  de ce qu'on n'écrit pas.
+  traitent le ton de marque en annexe, alors que c'est ce qui sert tous les
+  jours. Ici elle a le même poids, et elle montre la même phrase avant et
+  après réécriture plutôt que d'opposer deux listes : c'est le travail réel.
+- **La structure suit la torréfaction.** Les sections ne sont pas numérotées
+  01→05 mais nommées par les phases d'un roast — charge, point de bascule,
+  séchage, Maillard, premier crack, développement, drop — chacune avec sa
+  minute et sa température. Une courbe se trace à gauche à mesure qu'on
+  descend. Le repère dit quelque chose de vrai du métier au lieu de décorer.
 - **Un système, pas une planche.** Cinq teintes et trois familles
   typographiques, chacune avec sa règle d'emploi — de quoi produire une page
   neuve sans redemander l'avis du concepteur.
 
 ## Stack
 
-Next.js · TypeScript · Tailwind CSS · Vercel
+Vite · HTML, CSS et JavaScript sans framework · Vercel
+
+Pas de framework : c'est un document, pas une application. HTML, CSS et JS
+pèsent 14 ko compressés à eux trois — le reste du poids, ce sont les photos.
 
 ## Statut
 

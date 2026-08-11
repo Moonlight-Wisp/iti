@@ -13,6 +13,7 @@ npm-debug.log*
 Thumbs.db
 .vscode/
 .idea/
+.claude/
 
 # Vercel
 .vercel
