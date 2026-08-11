@@ -3,314 +3,570 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#17110b" />
-    <meta name="description" content="ÌTÌ — torréfacteur de café de spécialité. Charte de marque : logo, couleurs, typographie et déclinaisons." />
+    <meta name="theme-color" content="#150f0a" />
+    <meta name="description" content="Charte de marque d'ÌTÌ, torréfacteur de café de spécialité à Abidjan : le signe, la palette, la typographie, la voix et les supports." />
 
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="ÌTÌ — Identité de marque" />
-    <meta property="og:description" content="Charte de marque d'un torréfacteur de café de spécialité : du terroir à la tasse." />
+    <meta property="og:title" content="ÌTÌ — Charte de marque" />
+    <meta property="og:description" content="Comment ÌTÌ s'écrit, se dessine et se parle. Sept sections, aucune approximation." />
+    <meta property="og:image" content="/moodboard/storefront.webp" />
     <meta name="twitter:card" content="summary_large_image" />
 
-    <title>ÌTÌ — Identité de marque</title>
+    <title>ÌTÌ — Charte de marque</title>
 
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Hanken+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
 
     <link rel="stylesheet" href="/src/styles/tokens.css" />
     <link rel="stylesheet" href="/src/styles/main.css" />
     <script type="module" src="/src/main.js"></script>
   </head>
   <body>
-    <a class="skip-link" href="#manifeste">Aller au contenu</a>
+    <a class="skip" href="#manifeste">Aller au contenu</a>
 
-    <!-- ============ HEADER ============ -->
-    <header class="site-header">
-      <a class="brand" href="#top" aria-label="ÌTÌ, accueil">ÌTÌ</a>
-      <nav class="site-nav" aria-label="Sections">
-        <a href="#moodboard">Aperçu</a>
-        <a href="#logo">Logo</a>
-        <a href="#couleurs">Couleurs</a>
-        <a href="#typo">Typographie</a>
-        <a href="#voix">Voix</a>
-        <a href="#applications">Applications</a>
+    <!-- ═══════════ LE RAIL — courbe de torréfaction ═══════════
+         Time descend, la température va vers la droite. Le tracé
+         se dessine à mesure qu'on descend la page. Les points
+         sont les sections. -->
+    <div class="rail" aria-hidden="true">
+      <svg class="rail-svg" viewBox="0 0 88 1000" preserveAspectRatio="none">
+        <line class="rail-axis" x1="18" y1="0" x2="18" y2="1000" vector-effect="non-scaling-stroke" />
+        <path
+          class="rail-ghost"
+          d="M 66 0 C 57 42, 30 72, 25 118 C 22 205, 41 322, 48 396 C 51 462, 53 548, 55 612 C 58 672, 64 732, 67 772 C 69 812, 70 856, 71 892 C 72 932, 73 972, 74 1000"
+          vector-effect="non-scaling-stroke"
+        />
+        <path
+          class="rail-line"
+          d="M 66 0 C 57 42, 30 72, 25 118 C 22 205, 41 322, 48 396 C 51 462, 53 548, 55 612 C 58 672, 64 732, 67 772 C 69 812, 70 856, 71 892 C 72 932, 73 972, 74 1000"
+          vector-effect="non-scaling-stroke"
+        />
+        <g class="rail-dots">
+          <circle data-at="0.00" cx="66" cy="4" r="3" />
+          <circle data-at="0.12" cx="25" cy="118" r="3" />
+          <circle data-at="0.30" cx="48" cy="396" r="3" />
+          <circle data-at="0.47" cx="55" cy="612" r="3" />
+          <circle data-at="0.63" cx="67" cy="772" r="3" />
+          <circle data-at="0.78" cx="71" cy="892" r="3" />
+          <circle data-at="0.94" cx="74" cy="988" r="3" />
+        </g>
+      </svg>
+      <span class="rail-legend rail-legend--top">198&nbsp;°C</span>
+      <span class="rail-legend rail-legend--bot">211&nbsp;°C</span>
+    </div>
+
+    <!-- ═══════════ EN-TÊTE ═══════════ -->
+    <header class="head">
+      <a class="head-mark" href="#top" aria-label="ÌTÌ — haut de page">ÌTÌ</a>
+      <nav class="head-nav" aria-label="Sections de la charte">
+        <a href="#manifeste">Ce qu'on défend</a>
+        <a href="#signe">Le signe</a>
+        <a href="#palette">La palette</a>
+        <a href="#typographie">La typographie</a>
+        <a href="#voix">La voix</a>
+        <a href="#situation">En situation</a>
       </nav>
-      <span class="header-tag">Brand Guide · 2026</span>
+      <span class="head-phase" aria-hidden="true"><i></i><b data-phase>Charge</b></span>
     </header>
 
     <main id="top">
-      <!-- ============ HERO ============ -->
+      <!-- ═══════════ 1 · CHARGE — l'ouverture ═══════════ -->
       <section class="hero">
-        <div class="hero-grain" aria-hidden="true"></div>
-        <div class="shell hero-inner">
-          <p class="mono-label reveal">N°01 — Identité de marque</p>
-          <h1 class="hero-title reveal">ÌTÌ</h1>
-          <p class="hero-lede reveal">
-            Torréfacteur de café de spécialité.<br />
-            <span class="serif-italic">Du terroir africain à la tasse.</span>
+        <div class="shell hero-in">
+          <p class="phase phase--hero">
+            <span class="phase-name">Charge</span>
+            <span class="phase-sep"></span>
+            <span class="phase-data">0:00</span>
+            <span class="phase-data">198&nbsp;°C</span>
           </p>
-          <div class="hero-meta reveal">
-            <span>Single origin</span><i></i>
-            <span>Éthiopie · Rwanda · Burundi</span><i></i>
-            <span>Est. 2026</span>
-          </div>
+
+          <h1 class="mark" aria-label="ÌTÌ">
+            <span class="mark-l" aria-hidden="true">Ì</span><span class="mark-c" aria-hidden="true">T</span><span class="mark-r" aria-hidden="true">Ì</span>
+          </h1>
+          <p class="mark-sub">Torréfacteur de café de spécialité</p>
+
+          <p class="hero-thesis">
+            Ce document dit comment ÌTÌ s'écrit, se dessine et se
+            parle. Six sections, aucune approximation.
+          </p>
+
+          <dl class="lot">
+            <div><dt>Édition</dt><dd>1.0 — août 2026</dd></div>
+            <div><dt>Atelier</dt><dd>Abidjan, Côte d'Ivoire</dd></div>
+            <div><dt>Origines</dt><dd>Éthiopie · Rwanda · Burundi</dd></div>
+            <div><dt>Fondé</dt><dd>2026</dd></div>
+          </dl>
         </div>
-        <a href="#manifeste" class="scroll-cue reveal" aria-label="Défiler">
-          <span></span>
+
+        <a class="cue" href="#manifeste" aria-label="Descendre à la première section">
+          <span class="cue-line"></span>
         </a>
       </section>
 
-      <!-- ============ MOODBOARD ============ -->
-      <section class="section section--bone" id="moodboard">
+      <!-- ═══════════ BANDE PHOTO — la boutique ═══════════ -->
+      <figure class="band">
+        <img
+          src="/moodboard/storefront.webp"
+          alt="Façade de la boutique ÌTÌ : bois peint espresso, plaque de laiton gravée, olivier en pot."
+          width="1536" height="1024" loading="lazy" decoding="async"
+        />
+        <figcaption>
+          <span class="tag">Abidjan</span>
+          La plaque de laiton — le seul endroit où le signe est gravé plutôt qu'imprimé.
+        </figcaption>
+      </figure>
+
+      <!-- ═══════════ 2 · POINT DE BASCULE — le manifeste ═══════════ -->
+      <section class="sec" id="manifeste">
         <div class="shell">
-          <header class="section-head reveal">
-            <p class="eyebrow">Aperçu</p>
-            <h2>La marque en situation</h2>
-            <p class="section-sub">Le système appliqué — packaging, boutique, papeterie, goodies. Comme si ÌTÌ existait déjà.</p>
+          <header class="sec-head">
+            <p class="phase">
+              <span class="phase-name">Point de bascule</span>
+              <span class="phase-sep"></span>
+              <span class="phase-data">1:20</span>
+              <span class="phase-data">92&nbsp;°C</span>
+            </p>
+            <h2>Ce qu'on défend</h2>
           </header>
 
-          <div class="moodboard">
-            <figure class="mb reveal"><div class="mb-media"><img src="/moodboard/storefront.webp" alt="Façade de la boutique ÌTÌ" loading="lazy" width="1536" height="1024" /></div><figcaption>Boutique</figcaption></figure>
-            <figure class="mb reveal"><div class="mb-media"><img src="/moodboard/bag.webp" alt="Sachet de café ÌTÌ — Éthiopie" loading="lazy" width="1122" height="1402" /></div><figcaption>Packaging</figcaption></figure>
-            <figure class="mb reveal"><div class="mb-media"><img src="/moodboard/stationery.webp" alt="Cartes de visite et tampon ÌTÌ" loading="lazy" width="1254" height="1254" /></div><figcaption>Papeterie</figcaption></figure>
-            <figure class="mb reveal"><div class="mb-media"><img src="/moodboard/studio.webp" alt="Mur d'atelier ÌTÌ" loading="lazy" width="1536" height="1024" /></div><figcaption>L'atelier</figcaption></figure>
-            <figure class="mb reveal"><div class="mb-media"><img src="/moodboard/goodies.webp" alt="Tote, mug, pin's et carnet ÌTÌ" loading="lazy" width="1122" height="1402" /></div><figcaption>Goodies</figcaption></figure>
-            <figure class="mb reveal"><div class="mb-media"><img src="/moodboard/van.webp" alt="Van de livraison ÌTÌ" loading="lazy" width="1536" height="1024" /></div><figcaption>La livraison</figcaption></figure>
-            <figure class="mb reveal"><div class="mb-media"><img src="/moodboard/cup.webp" alt="Tasse à espresso ÌTÌ" loading="lazy" width="1536" height="1024" /></div><figcaption>Le rituel</figcaption></figure>
-            <figure class="mb reveal"><div class="mb-media"><img src="/moodboard/brewing.webp" alt="Préparation V60 avec le café ÌTÌ" loading="lazy" width="1536" height="1024" /></div><figcaption>Préparation</figcaption></figure>
-          </div>
-        </div>
-      </section>
-
-      <!-- ============ MANIFESTO ============ -->
-      <section class="section section--bone" id="manifeste">
-        <div class="shell">
-          <p class="eyebrow reveal">Le manifeste</p>
-          <p class="manifesto reveal">
-            Nous ne vendons pas seulement du café. Nous portons la voix de
-            producteurs, d'altitudes et de saisons. Chaque origine est
-            torréfiée pour <em>révéler</em>, jamais pour masquer — parce que le
-            meilleur du café est déjà dans le grain.
+          <p class="creed">
+            Un lot n'est bon qu'une fois. Il arrive, on le goûte, on
+            cherche la courbe qui le révèle. La récolte suivante ne
+            ressemble pas à la précédente et tout est à refaire.
+            <em>C'est un métier de saisons, pas de recettes.</em>
           </p>
-          <div class="manifesto-values reveal">
-            <div><span class="mono-label">01</span><h3>Origine</h3><p>Traçable, single origin, relation directe.</p></div>
-            <div><span class="mono-label">02</span><h3>Artisanat</h3><p>Torréfaction lente, par petits lots.</p></div>
-            <div><span class="mono-label">03</span><h3>Chaleur</h3><p>Une marque humaine, généreuse, sincère.</p></div>
-            <div><span class="mono-label">04</span><h3>Transparence</h3><p>Prix, process et producteurs, à découvert.</p></div>
-          </div>
+
+          <ul class="vows">
+            <li>
+              <p class="vow-fig">60&nbsp;kg</p>
+              <h3>Un seul lot à la fois</h3>
+              <p>La capacité d'un tambour. Aucune origine n'est assemblée avec une autre.</p>
+            </li>
+            <li>
+              <p class="vow-fig">4,20&nbsp;$</p>
+              <h3>Le prix payé, imprimé</h3>
+              <p>Ce qu'on a versé au producteur, au kilo de vert, figure sur chaque sachet.</p>
+            </li>
+            <li>
+              <p class="vow-fig">J+0</p>
+              <h3>La date de torréfaction</h3>
+              <p>Pas une date limite. On indique le jour où le grain est sorti du tambour.</p>
+            </li>
+            <li>
+              <p class="vow-fig">×3</p>
+              <h3>Goûté trois fois</h3>
+              <p>À la sortie, à trois jours, à dix jours. Un lot qui ne tient pas ne part pas.</p>
+            </li>
+          </ul>
         </div>
       </section>
 
-      <!-- ============ LOGO ============ -->
-      <section class="section section--espresso" id="logo">
+      <!-- ═══════════ 3 · SÉCHAGE — le signe ═══════════ -->
+      <section class="sec" id="signe">
         <div class="shell">
-          <header class="section-head reveal">
-            <p class="eyebrow eyebrow--dark">01</p>
-            <h2>Le logo</h2>
-            <p class="section-sub">Un wordmark éditorial et un sceau de torréfacteur. Deux registres, une même voix.</p>
+          <header class="sec-head">
+            <p class="phase">
+              <span class="phase-name">Séchage</span>
+              <span class="phase-sep"></span>
+              <span class="phase-data">4:40</span>
+              <span class="phase-data">150&nbsp;°C</span>
+            </p>
+            <h2>Le signe</h2>
+            <p class="sec-sub">
+              Trois lettres, deux accents, un axe. ÌTÌ se lit à
+              l'identique dans un miroir — c'est la seule fantaisie
+              que le signe s'autorise.
+            </p>
           </header>
 
-          <div class="logo-grid">
-            <div class="logo-card logo-card--wide reveal">
-              <div class="logo-showcase">
-                <span class="logo-wordmark">ÌTÌ</span>
+          <div class="signs">
+            <!-- A — le wordmark -->
+            <article class="sign sign--wide">
+              <div class="sign-stage">
+                <span class="stage-mark">ÌTÌ</span>
+                <span class="axis" aria-hidden="true"></span>
               </div>
-              <p class="card-caption"><span class="mono-label">A</span> Wordmark principal — Fraunces</p>
-            </div>
+              <p class="sign-cap"><span class="key">A</span> Le wordmark, et son axe de symétrie</p>
+            </article>
 
-            <div class="logo-card reveal">
-              <div class="logo-showcase">
-                <!-- Seal -->
-                <svg class="seal" viewBox="0 0 160 160" role="img" aria-label="Sceau ÌTÌ">
-                  <circle cx="80" cy="80" r="76" fill="none" stroke="var(--clay)" stroke-width="2"/>
-                  <circle cx="80" cy="80" r="66" fill="var(--clay)"/>
-                  <circle cx="80" cy="80" r="55" fill="var(--espresso)"/>
-                  <g transform="translate(80 80) rotate(-20)">
-                    <ellipse rx="20" ry="30" fill="var(--bone)"/>
-                    <path d="M0,-27 C7,-14 7,14 0,27" fill="none" stroke="var(--espresso)" stroke-width="3.5" stroke-linecap="round"/>
-                  </g>
+            <!-- B — le sceau -->
+            <article class="sign">
+              <div class="sign-stage">
+                <svg class="seal" viewBox="0 0 200 200" role="img" aria-label="Sceau ÌTÌ : torréfacteur de café de spécialité">
+                  <defs>
+                    <path id="arcT" d="M 22 100 A 78 78 0 0 1 178 100" fill="none" />
+                    <path id="arcB" d="M 32 100 A 68 68 0 0 0 168 100" fill="none" />
+                  </defs>
+                  <circle cx="100" cy="100" r="90" class="seal-ring" />
+                  <circle cx="100" cy="100" r="85" class="seal-ring seal-ring--thin" />
+                  <text class="seal-txt"><textPath href="#arcT" startOffset="50%" text-anchor="middle">TORRÉFACTEUR</textPath></text>
+                  <text class="seal-txt"><textPath href="#arcB" startOffset="50%" text-anchor="middle">DE CAFÉ DE SPÉCIALITÉ</textPath></text>
+                  <text class="seal-mark" x="100" y="112" text-anchor="middle">ÌTÌ</text>
+                  <circle cx="17" cy="100" r="2.5" class="seal-dot" />
+                  <circle cx="183" cy="100" r="2.5" class="seal-dot" />
                 </svg>
               </div>
-              <p class="card-caption"><span class="mono-label">B</span> Le sceau — grain</p>
-            </div>
-
-            <div class="logo-card reveal">
-              <div class="logo-showcase logo-showcase--split">
-                <span class="logo-wordmark logo-wordmark--knock">ÌTÌ</span>
-              </div>
-              <p class="card-caption"><span class="mono-label">C</span> Version monochrome</p>
-            </div>
-
-            <div class="logo-card logo-card--wide reveal">
-              <div class="logo-clearspace">
-                <span class="logo-wordmark logo-wordmark--sm">ÌTÌ</span>
-                <span class="cs-line cs-top"></span><span class="cs-line cs-bottom"></span>
-                <span class="cs-line cs-left"></span><span class="cs-line cs-right"></span>
-              </div>
-              <p class="card-caption"><span class="mono-label">D</span> Zone de protection = hauteur du « Ì »</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ============ COLORS ============ -->
-      <section class="section section--bone" id="couleurs">
-        <div class="shell">
-          <header class="section-head reveal">
-            <p class="eyebrow">02</p>
-            <h2>La palette</h2>
-            <p class="section-sub">Une base espresso et papier, réveillée par la terre et l'or. Sobre, chaude, alimentaire.</p>
-          </header>
-
-          <div class="swatches">
-            <article class="swatch reveal" style="--sw:var(--espresso)">
-              <div class="swatch-chip"></div>
-              <div class="swatch-info"><strong>Espresso</strong><span class="mono-label">#17110B</span><em>Fonds, texte inversé</em></div>
+              <p class="sign-cap"><span class="key">B</span> Le sceau — tampon, cire, fond de sachet</p>
             </article>
-            <article class="swatch reveal" style="--sw:var(--clay)">
-              <div class="swatch-chip"></div>
-              <div class="swatch-info"><strong>Terracotta</strong><span class="mono-label">#C0562F</span><em>Accent primaire</em></div>
-            </article>
-            <article class="swatch reveal" style="--sw:var(--ochre)">
-              <div class="swatch-chip"></div>
-              <div class="swatch-info"><strong>Ocre doré</strong><span class="mono-label">#D89A4A</span><em>Accent secondaire</em></div>
-            </article>
-            <article class="swatch reveal" style="--sw:var(--olive)">
-              <div class="swatch-chip"></div>
-              <div class="swatch-info"><strong>Olive</strong><span class="mono-label">#6E6B4E</span><em>Neutre d'appui</em></div>
-            </article>
-            <article class="swatch reveal" style="--sw:var(--bone)">
-              <div class="swatch-chip swatch-chip--bordered"></div>
-              <div class="swatch-info"><strong>Papier</strong><span class="mono-label">#ECE5D5</span><em>Fonds clairs</em></div>
-            </article>
-          </div>
-        </div>
-      </section>
 
-      <!-- ============ TYPOGRAPHY ============ -->
-      <section class="section section--espresso" id="typo">
-        <div class="shell">
-          <header class="section-head reveal">
-            <p class="eyebrow eyebrow--dark">03</p>
-            <h2>La typographie</h2>
-            <p class="section-sub">Le contraste héritage / contemporain : un serif de caractère, une grotesque nette, un mono technique.</p>
-          </header>
-
-          <div class="type-stack">
-            <div class="type-row reveal">
-              <div class="type-spec"><span class="mono-label">Display</span><strong>Fraunces</strong><em>Titres · éditorial</em></div>
-              <div class="type-sample type-sample--display">Aa</div>
-            </div>
-            <div class="type-row reveal">
-              <div class="type-spec"><span class="mono-label">Texte</span><strong>Hanken Grotesk</strong><em>Interface · lecture</em></div>
-              <div class="type-sample type-sample--body">Aa</div>
-            </div>
-            <div class="type-row reveal">
-              <div class="type-spec"><span class="mono-label">Mono</span><strong>Space Mono</strong><em>Labels · données d'origine</em></div>
-              <div class="type-sample type-sample--mono">Aa</div>
-            </div>
-          </div>
-
-          <p class="type-line serif-italic reveal">« Du terroir à la tasse. »</p>
-        </div>
-      </section>
-
-      <!-- ============ VOICE ============ -->
-      <section class="section section--bone" id="voix">
-        <div class="shell">
-          <header class="section-head reveal">
-            <p class="eyebrow">04</p>
-            <h2>La voix</h2>
-            <p class="section-sub">On parle comme un artisan sûr de lui : chaleureux, précis, sans jargon.</p>
-          </header>
-          <div class="voice-grid">
-            <div class="voice-col voice-col--do reveal">
-              <p class="mono-label">On dit</p>
-              <ul>
-                <li>« Récolté à 1 900 m, séché au soleil. »</li>
-                <li>« Un café qui a du répondant. »</li>
-                <li>« On connaît le producteur par son prénom. »</li>
-              </ul>
-            </div>
-            <div class="voice-col voice-col--dont reveal">
-              <p class="mono-label">On évite</p>
-              <ul>
-                <li>« Le meilleur café du monde. »</li>
-                <li>« Expérience gustative disruptive. »</li>
-                <li>« Grade AAA premium ultra. »</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ============ APPLICATIONS ============ -->
-      <section class="section section--espresso" id="applications">
-        <div class="shell">
-          <header class="section-head reveal">
-            <p class="eyebrow eyebrow--dark">05</p>
-            <h2>Les applications</h2>
-            <p class="section-sub">L'identité au contact du réel — packaging, papeterie, réseaux.</p>
-          </header>
-
-          <div class="apps-grid">
-            <!-- Coffee bag -->
-            <figure class="app app--bag reveal">
-              <div class="bag">
-                <div class="bag-top"></div>
-                <div class="bag-body">
-                  <span class="bag-mono">SINGLE ORIGIN / N°01</span>
-                  <span class="bag-word">ÌTÌ</span>
-                  <span class="bag-origin">ÉTHIOPIE<br /><em>Yirgacheffe · lavé</em></span>
-                  <span class="bag-foot mono-label">250 G · 1 900 M</span>
+            <!-- C — le lockup -->
+            <article class="sign">
+              <div class="sign-stage sign-stage--paper">
+                <div class="lockup">
+                  <span class="lockup-mark">ÌTÌ</span>
+                  <span class="lockup-line">Torréfacteur<br />de café de spécialité</span>
+                  <span class="lockup-est">Est. 2026</span>
                 </div>
               </div>
-              <figcaption>Sachet 250 g</figcaption>
+              <p class="sign-cap"><span class="key">C</span> Le lockup vertical, sur papier</p>
+            </article>
+
+            <!-- D — la zone de protection -->
+            <article class="sign sign--wide">
+              <div class="sign-stage sign-stage--clear">
+                <span class="stage-mark stage-mark--sm">ÌTÌ</span>
+                <span class="clear clear-t"></span><span class="clear clear-b"></span>
+                <span class="clear clear-l"></span><span class="clear clear-r"></span>
+                <span class="clear-unit">×1</span>
+              </div>
+              <p class="sign-cap"><span class="key">D</span> Zone de protection — une hauteur d'accent sur les quatre côtés</p>
+            </article>
+          </div>
+
+          <!-- Les mauvais usages : ce qui distingue une charte d'un moodboard -->
+          <h3 class="sub-head">Ce qu'on ne fait jamais</h3>
+          <ul class="dont">
+            <li>
+              <div class="dont-box"><span class="dont-mark dont-mark--stretch">ÌTÌ</span></div>
+              <p>Ne pas déformer. Le signe se met à l'échelle, il ne s'étire pas.</p>
+            </li>
+            <li>
+              <div class="dont-box"><span class="dont-mark dont-mark--tilt">ÌTÌ</span></div>
+              <p>Ne pas incliner. L'axe de symétrie reste vertical.</p>
+            </li>
+            <li>
+              <div class="dont-box"><span class="dont-mark dont-mark--serif">ÌTÌ</span></div>
+              <p>Ne pas resaisir le signe dans une autre typographie.</p>
+            </li>
+            <li>
+              <div class="dont-box dont-box--busy"><span class="dont-mark">ÌTÌ</span></div>
+              <p>Ne pas poser sur une image chargée sans voile ni aplat.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ═══════════ 4 · MAILLARD — la palette ═══════════ -->
+      <section class="sec" id="palette">
+        <div class="shell">
+          <header class="sec-head">
+            <p class="phase">
+              <span class="phase-name">Maillard</span>
+              <span class="phase-sep"></span>
+              <span class="phase-data">7:10</span>
+              <span class="phase-data">165&nbsp;°C</span>
+            </p>
+            <h2>La palette</h2>
+            <p class="sec-sub">
+              Cinq valeurs, un rôle chacune. La proportion compte
+              autant que la teinte : c'est elle qui fait tenir
+              l'ensemble.
+            </p>
+          </header>
+
+          <!-- L'échelle, d'un seul tenant — comme une bande Agtron -->
+          <div class="scale">
+            <div class="scale-strip">
+              <div class="chip" style="--c: var(--espresso)"></div>
+              <div class="chip" style="--c: var(--olive)"></div>
+              <div class="chip" style="--c: var(--clay)"></div>
+              <div class="chip" style="--c: var(--brass)"></div>
+              <div class="chip" style="--c: var(--kraft)"></div>
+            </div>
+
+            <ol class="scale-keys">
+              <li>
+                <span class="sw" style="--c: var(--espresso)"></span>
+                <h3>Espresso</h3>
+                <p class="hex">#17110B</p>
+                <p>Le sol. Toute surface de marque part de là, écran comme imprimé.</p>
+              </li>
+              <li>
+                <span class="sw" style="--c: var(--olive)"></span>
+                <h3>Olive</h3>
+                <p class="hex">#6E6B4E</p>
+                <p>L'ombre. Séparations, texte secondaire, jamais un aplat plein.</p>
+              </li>
+              <li>
+                <span class="sw" style="--c: var(--clay)"></span>
+                <h3>Terracotta</h3>
+                <p class="hex">#C0562F</p>
+                <p>L'étiquette. Réservé au papier imprimé — bandeau de sachet, verso de carte.</p>
+              </li>
+              <li>
+                <span class="sw" style="--c: var(--brass)"></span>
+                <h3>Laiton</h3>
+                <p class="hex">#D89A4A</p>
+                <p>La lumière. Filets, sceau, signalétique gravée. Un seul foyer par support.</p>
+              </li>
+              <li>
+                <span class="sw" style="--c: var(--kraft)"></span>
+                <h3>Kraft</h3>
+                <p class="hex">#ECE5D5</p>
+                <p>Le papier. Fonds imprimés et texte inversé. Jamais un fond d'écran.</p>
+              </li>
+            </ol>
+          </div>
+
+          <!-- La proportion : la règle que personne n'écrit jamais -->
+          <div class="ratio">
+            <h3 class="sub-head sub-head--flush">La proportion</h3>
+            <div class="ratio-bar">
+              <span style="--c: var(--espresso); --w: 74%"><b>74</b></span>
+              <span style="--c: var(--kraft);    --w: 10%"><b>10</b></span>
+              <span style="--c: var(--brass);    --w: 8%"><b>8</b></span>
+              <span style="--c: var(--clay);     --w: 5%"><b>5</b></span>
+              <span style="--c: var(--olive);    --w: 3%"><b>3</b></span>
+            </div>
+            <p class="ratio-note">
+              Le terracotta ne dépasse jamais 5&nbsp;% d'un support :
+              il signale, il ne décore pas. Si un visuel paraît terne,
+              c'est le laiton qu'on augmente, pas le terracotta.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════ 5 · 1ER CRACK — la typographie ═══════════ -->
+      <section class="sec" id="typographie">
+        <div class="shell">
+          <header class="sec-head">
+            <p class="phase">
+              <span class="phase-name">1<sup>er</sup> crack</span>
+              <span class="phase-sep"></span>
+              <span class="phase-data">9:05</span>
+              <span class="phase-data">196&nbsp;°C</span>
+            </p>
+            <h2>La typographie</h2>
+            <p class="sec-sub">
+              Le signe est géométrique : la marque parle donc en
+              géométrique. Un humaniste pour lire, un mono pour tout
+              ce qui se mesure. Aucun serif — nulle part.
+            </p>
+          </header>
+
+          <div class="faces">
+            <article class="face">
+              <div class="face-spec">
+                <p class="face-role">Le signe</p>
+                <h3>Jost</h3>
+                <p class="face-use">300 &amp; 400 · Titres, wordmark, signalétique</p>
+                <p class="face-why">Lignée Futura, comme la gravure de la plaque. En capitales, interlettrage large.</p>
+              </div>
+              <p class="face-sample face-sample--mark">Aàg</p>
+            </article>
+
+            <article class="face">
+              <div class="face-spec">
+                <p class="face-role">La lecture</p>
+                <h3>Instrument Sans</h3>
+                <p class="face-use">400 &amp; 500 · Paragraphes, interface</p>
+                <p class="face-why">Humaniste, chaleureuse à petite taille. Elle porte le texte sans jamais se faire remarquer.</p>
+              </div>
+              <p class="face-sample face-sample--text">Aàg</p>
+            </article>
+
+            <article class="face">
+              <div class="face-spec">
+                <p class="face-role">La mesure</p>
+                <h3>IBM Plex Mono</h3>
+                <p class="face-use">400 &amp; 500 · Altitudes, températures, durées, prix</p>
+                <p class="face-why">Chiffres alignés en colonnes. C'est la typographie du carnet de torréfaction.</p>
+              </div>
+              <p class="face-sample face-sample--data">Aàg</p>
+            </article>
+          </div>
+
+          <!-- Le mono en situation réelle : un carnet de torréfaction -->
+          <h3 class="sub-head">Le mono en situation</h3>
+          <div class="logbook">
+            <table>
+              <caption class="sr">Extrait du carnet de torréfaction, semaine 32</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Lot</th>
+                  <th scope="col">Origine</th>
+                  <th scope="col" class="num">Alt.</th>
+                  <th scope="col" class="num">Charge</th>
+                  <th scope="col" class="num">Bascule</th>
+                  <th scope="col" class="num">1<sup>er</sup> crack</th>
+                  <th scope="col" class="num">Drop</th>
+                  <th scope="col" class="num">DTR</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">ET-014</th><td>Yirgacheffe</td><td class="num">1 900 m</td><td class="num">198 °C</td><td class="num">1:20</td><td class="num">9:05</td><td class="num">11:40</td><td class="num">22,1 %</td></tr>
+                <tr><th scope="row">RW-007</th><td>Nyamasheke</td><td class="num">1 750 m</td><td class="num">196 °C</td><td class="num">1:28</td><td class="num">9:20</td><td class="num">11:55</td><td class="num">21,8 %</td></tr>
+                <tr><th scope="row">BI-002</th><td>Kayanza</td><td class="num">1 800 m</td><td class="num">197 °C</td><td class="num">1:24</td><td class="num">9:12</td><td class="num">11:48</td><td class="num">22,4 %</td></tr>
+              </tbody>
+            </table>
+            <p class="logbook-note">
+              DTR — part du temps passée après le premier crack. En
+              dessous de 20&nbsp;%, le grain reste fermé ; au-dessus de
+              25&nbsp;%, il perd son acidité.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════ 6 · DÉVELOPPEMENT — la voix ═══════════ -->
+      <section class="sec" id="voix">
+        <div class="shell">
+          <header class="sec-head">
+            <p class="phase">
+              <span class="phase-name">Développement</span>
+              <span class="phase-sep"></span>
+              <span class="phase-data">10:30</span>
+              <span class="phase-data">205&nbsp;°C</span>
+            </p>
+            <h2>La voix</h2>
+            <p class="sec-sub">
+              On décrit, on ne vante pas. Toute affirmation doit
+              pouvoir être vérifiée par quelqu'un qui pousse la porte
+              de l'atelier.
+            </p>
+          </header>
+
+          <ul class="swap">
+            <li>
+              <p class="swap-from"><span class="swap-tag">Écrit ainsi</span>Un café d'exception aux arômes complexes.</p>
+              <p class="swap-to"><span class="swap-tag">Se réécrit</span>Jasmin, bergamote, une acidité de citron vert.</p>
+            </li>
+            <li>
+              <p class="swap-from"><span class="swap-tag">Écrit ainsi</span>Torréfaction artisanale premium.</p>
+              <p class="swap-to"><span class="swap-tag">Se réécrit</span>Torréfié mardi. 11 min 40, lot de 60 kg.</p>
+            </li>
+            <li>
+              <p class="swap-from"><span class="swap-tag">Écrit ainsi</span>Nous sélectionnons les meilleurs grains.</p>
+              <p class="swap-to"><span class="swap-tag">Se réécrit</span>Chez Dukale, à Yirgacheffe, à 1 900 m.</p>
+            </li>
+            <li>
+              <p class="swap-from"><span class="swap-tag">Écrit ainsi</span>Une expérience gustative unique.</p>
+              <p class="swap-to"><span class="swap-tag">Se réécrit</span>Goûtez-le filtre avant de le passer en espresso.</p>
+            </li>
+          </ul>
+
+          <ol class="rules">
+            <li><span>01</span>Un chiffre exact vaut mieux qu'un adjectif. Toujours.</li>
+            <li><span>02</span>Le producteur a un nom. On l'écrit.</li>
+            <li><span>03</span>Aucun superlatif : ni « meilleur », ni « exception », ni « unique ».</li>
+            <li><span>04</span>Si la phrase pourrait servir à un autre torréfacteur, elle est à refaire.</li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ═══════════ 7 · DROP — en situation ═══════════ -->
+      <section class="sec sec--last" id="situation">
+        <div class="shell">
+          <header class="sec-head">
+            <p class="phase">
+              <span class="phase-name">Drop</span>
+              <span class="phase-sep"></span>
+              <span class="phase-data">11:40</span>
+              <span class="phase-data">211&nbsp;°C</span>
+            </p>
+            <h2>En situation</h2>
+            <p class="sec-sub">
+              Le système au contact du réel — d'abord les gabarits,
+              ensuite la marque telle qu'on la croiserait.
+            </p>
+          </header>
+
+          <!-- Gabarits reconstruits en CSS -->
+          <div class="mocks">
+            <figure class="mock">
+              <div class="bag">
+                <div class="bag-label">
+                  <span class="bag-seal"></span>
+                  <span class="bag-top">Single origin</span>
+                  <span class="bag-mark">ÌTÌ</span>
+                  <span class="bag-origin">Éthiopie</span>
+                  <span class="bag-var">Yirgacheffe · Lavé</span>
+                  <span class="bag-row"><b>250 g</b><i></i><b>1 900 m</b></span>
+                  <span class="bag-foot">Torréfié à Abidjan<br />Du terroir à la tasse.</span>
+                </div>
+              </div>
+              <figcaption>Sachet 250 g — bandeau terracotta sur kraft</figcaption>
             </figure>
 
-            <!-- Business card -->
-            <figure class="app app--card reveal">
-              <div class="bizcard">
-                <span class="bizcard-word">ÌTÌ</span>
-                <span class="bizcard-mono mono-label">Torréfacteur · Abidjan</span>
+            <figure class="mock">
+              <div class="cards">
+                <div class="card card--paper">
+                  <span class="card-mark">ÌTÌ</span>
+                  <span class="card-line">Torréfacteur<br />de café de spécialité</span>
+                  <span class="card-est">Est. 2026</span>
+                </div>
+                <div class="card card--dark">
+                  <span class="card-mark">ÌTÌ</span>
+                  <span class="card-line">Torréfacteur<br />de café de spécialité</span>
+                  <span class="card-est">Est. 2026</span>
+                </div>
+                <div class="card card--clay">
+                  <span class="card-claim">Du terroir à la tasse.</span>
+                  <span class="card-dot"></span>
+                  <span class="card-line">Torréfaction artisanale<br />Origines traçables</span>
+                  <span class="card-est">Abidjan, Côte d'Ivoire</span>
+                </div>
               </div>
-              <div class="bizcard bizcard--back">
-                <span class="serif-italic">Du terroir<br />à la tasse.</span>
-              </div>
-              <figcaption>Carte de visite</figcaption>
+              <figcaption>Cartes — recto papier, recto espresso, verso terracotta</figcaption>
             </figure>
+          </div>
 
-            <!-- Instagram -->
-            <figure class="app app--social reveal">
-              <div class="igpost">
-                <span class="ig-mono mono-label">ÉTHIOPIE — 1 900 M</span>
-                <span class="ig-head">Notes de<br /><em>jasmin & agrume.</em></span>
-                <svg class="ig-seal" viewBox="0 0 60 60" aria-hidden="true">
-                  <circle cx="30" cy="30" r="28" fill="none" stroke="var(--ochre)" stroke-width="1.5"/>
-                  <g transform="translate(30 30) rotate(-20)"><ellipse rx="8" ry="12" fill="var(--ochre)"/><path d="M0,-11 C3,-5 3,5 0,11" fill="none" stroke="var(--espresso)" stroke-width="1.6"/></g>
-                </svg>
-              </div>
-              <figcaption>Post Instagram</figcaption>
-            </figure>
+          <!-- Les photos -->
+          <h3 class="sub-head">La marque telle qu'on la croiserait</h3>
+          <div class="board">
+            <figure class="tile"><img src="/moodboard/bag.webp" alt="Sachet de café ÌTÌ Éthiopie posé sur un plateau de bois." width="1122" height="1402" loading="lazy" decoding="async" /><figcaption>Packaging</figcaption></figure>
+            <figure class="tile"><img src="/moodboard/stationery.webp" alt="Cartes de visite ÌTÌ et tampon de laiton sur papier kraft." width="1254" height="1254" loading="lazy" decoding="async" /><figcaption>Papeterie</figcaption></figure>
+            <figure class="tile"><img src="/moodboard/studio.webp" alt="Mur de l'atelier ÌTÌ : tirages encadrés, étagère de sachets kraft." width="1536" height="1024" loading="lazy" decoding="async" /><figcaption>L'atelier</figcaption></figure>
+            <figure class="tile"><img src="/moodboard/cup.webp" alt="Tasse à espresso en céramique terracotta sur lin brut." width="1536" height="1024" loading="lazy" decoding="async" /><figcaption>Le rituel</figcaption></figure>
+            <figure class="tile"><img src="/moodboard/goodies.webp" alt="Tote en coton écru, mug, pin's et carnet ÌTÌ à plat." width="1122" height="1402" loading="lazy" decoding="async" /><figcaption>Goodies</figcaption></figure>
+            <figure class="tile"><img src="/moodboard/van.webp" alt="Van de livraison ÌTÌ terracotta sur une rue pavée." width="1536" height="1024" loading="lazy" decoding="async" /><figcaption>La livraison</figcaption></figure>
+            <figure class="tile"><img src="/moodboard/brewing.webp" alt="Extraction en V60 du café ÌTÌ, vapeur au-dessus de la carafe." width="1536" height="1024" loading="lazy" decoding="async" /><figcaption>L'extraction</figcaption></figure>
           </div>
         </div>
       </section>
     </main>
 
-    <!-- ============ FOOTER ============ -->
-    <footer class="site-footer">
-      <div class="shell footer-inner">
-        <div class="footer-brand">
-          <span class="logo-wordmark logo-wordmark--sm">ÌTÌ</span>
-          <p>Projet fictif — étude d'identité de marque.</p>
+    <!-- ═══════════ PIED ═══════════ -->
+    <footer class="foot">
+      <div class="shell foot-in">
+        <div class="foot-mark">
+          <svg class="seal seal--sm" viewBox="0 0 200 200" role="img" aria-label="Sceau ÌTÌ">
+            <defs>
+              <path id="arcT2" d="M 22 100 A 78 78 0 0 1 178 100" fill="none" />
+              <path id="arcB2" d="M 32 100 A 68 68 0 0 0 168 100" fill="none" />
+            </defs>
+            <circle cx="100" cy="100" r="90" class="seal-ring" />
+            <circle cx="100" cy="100" r="85" class="seal-ring seal-ring--thin" />
+            <text class="seal-txt"><textPath href="#arcT2" startOffset="50%" text-anchor="middle">TORRÉFACTEUR</textPath></text>
+            <text class="seal-txt"><textPath href="#arcB2" startOffset="50%" text-anchor="middle">DE CAFÉ DE SPÉCIALITÉ</textPath></text>
+            <text class="seal-mark" x="100" y="112" text-anchor="middle">ÌTÌ</text>
+          </svg>
+          <p class="foot-claim">Du terroir à la tasse.</p>
         </div>
-        <div class="footer-meta">
-          <p class="mono-label">Design & direction artistique</p>
-          <p class="footer-author">Michael Kodji</p>
-          <p class="mono-label footer-year">Abidjan · 2026</p>
-        </div>
+
+        <dl class="foot-meta">
+          <div><dt>Charte</dt><dd>Version 1.0 — août 2026</dd></div>
+          <div><dt>Direction artistique</dt><dd>Michael Kodji</dd></div>
+          <div><dt>Statut</dt><dd>Projet fictif, étude d'identité</dd></div>
+        </dl>
       </div>
+      <p class="foot-end">
+        <span>ÌTÌ · Abidjan</span>
+        <span>Drop à 11:40 — 211&nbsp;°C</span>
+      </p>
     </footer>
   </body>
 </html>

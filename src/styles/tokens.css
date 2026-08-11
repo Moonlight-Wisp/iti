@@ -1,58 +1,84 @@
 /* ============================================================
-   ÌTÌ — Design tokens
-   Editorial, espresso-dominant coffee identity.
+   ÌTÌ — Jetons de design
+   Un continuum sombre qui fonce le long de la page, comme un
+   grain le long de sa courbe. Le laiton fait la lumière.
    ============================================================ */
 
 :root {
-  /* — Core palette — */
-  --espresso:      #17110b; /* deep near-black, warm */
-  --espresso-2:    #211812; /* raised dark surface */
-  --espresso-3:    #2c2018; /* hover / border on dark */
-  --bone:          #ece5d5; /* warm greige paper */
-  --bone-2:        #f4eee1; /* lighter paper */
-  --clay:          #c0562f; /* primary accent — terracotta */
-  --clay-deep:     #9b4022;
-  --ochre:         #d89a4a; /* secondary accent — gold */
-  --olive:         #6e6b4e; /* grounding neutral */
+  /* — Le sol : l'échelle de torréfaction —
+     Ces cinq valeurs ne sont pas décoratives : la page les
+     traverse de haut en bas, de la charge au drop. */
+  --roast-0:  #1b1310; /* charge */
+  --roast-1:  #171009;
+  --roast-2:  #130d08;
+  --roast-3:  #100b07;
+  --roast-4:  #0d0906; /* drop */
 
-  /* — Text — */
-  --ink:           #2a1e15; /* text on light */
-  --ink-soft:      #6a5745; /* muted text on light */
-  --cream:         #efe7d8; /* text on dark */
-  --cream-soft:    #b7a893; /* muted text on dark */
+  /* — Surfaces posées sur le sol — */
+  --raise:    #1f1710; /* panneau surélevé */
+  --raise-2:  #261c14; /* survol, bordure haute */
 
-  /* — Lines — */
-  --line-dark:     rgba(239, 231, 216, 0.14); /* on espresso */
-  --line-light:    rgba(42, 30, 21, 0.14);    /* on bone */
+  /* — Les couleurs de la marque —
+     Verrouillées : elles existent déjà, imprimées, dans les
+     photos du dossier /moodboard. On ne les retouche pas. */
+  --espresso: #17110b;
+  --clay:     #c0562f; /* l'étiquette */
+  --clay-lo:  #9b4022;
+  --brass:    #d89a4a; /* la lumière */
+  --brass-hi: #eab97a;
+  --olive:    #6e6b4e; /* l'ombre */
+  --kraft:    #ece5d5; /* le papier */
+  --kraft-2:  #d6c9b0;
 
-  /* — Type — */
-  --font-display: "Fraunces", "Times New Roman", Georgia, serif;
-  --font-body:    "Hanken Grotesk", system-ui, -apple-system, sans-serif;
-  --font-mono:    "Space Mono", ui-monospace, "SFMono-Regular", monospace;
+  /* — Le texte — */
+  --cream:      #f0e9dc;
+  --cream-2:    #b9a992; /* secondaire */
+  --cream-3:    #90806c; /* tertiaire, données au repos — calé à 4,8:1 sur le sol le plus clair */
+  --ink:        #17110b; /* sur papier */
+  --ink-2:      #5f5241;
 
-  /* Fluid type scale */
-  --step--1: clamp(0.78rem, 0.74rem + 0.2vw, 0.88rem);
-  --step-0:  clamp(1rem, 0.95rem + 0.25vw, 1.13rem);
-  --step-1:  clamp(1.25rem, 1.15rem + 0.5vw, 1.55rem);
-  --step-2:  clamp(1.6rem, 1.4rem + 1vw, 2.2rem);
-  --step-3:  clamp(2.1rem, 1.7rem + 2vw, 3.3rem);
-  --step-4:  clamp(2.8rem, 2rem + 4vw, 5rem);
-  --step-5:  clamp(3.6rem, 2rem + 8vw, 8.5rem);
+  /* — Les filets — */
+  --rule:      rgba(240, 233, 220, 0.10);
+  --rule-2:    rgba(240, 233, 220, 0.18);
+  --rule-brass: rgba(216, 154, 74, 0.34);
+  --rule-ink:  rgba(23, 17, 11, 0.16);
 
-  /* — Spacing rhythm (8pt) — */
-  --space-2: 8px;
-  --space-3: 16px;
-  --space-4: 24px;
-  --space-5: 40px;
-  --space-6: 64px;
-  --space-7: 96px;
-  --space-8: 140px;
+  /* — Les caractères —
+     Le signe imprimé de la marque est géométrique. La charte
+     parle donc en géométrique, et jamais en serif. */
+  --font-mark: "Jost", "Futura", "Century Gothic", sans-serif;
+  --font-text: "Instrument Sans", system-ui, -apple-system, sans-serif;
+  --font-data: "IBM Plex Mono", ui-monospace, "SFMono-Regular", monospace;
 
-  /* — Layout — */
-  --shell: min(1200px, 100% - 48px);
-  --radius: 14px;
+  /* — L'échelle typographique — */
+  --t-xs:  clamp(0.688rem, 0.66rem + 0.14vw, 0.75rem);
+  --t-sm:  clamp(0.813rem, 0.78rem + 0.16vw, 0.875rem);
+  --t-md:  clamp(1rem, 0.96rem + 0.2vw, 1.094rem);
+  --t-lg:  clamp(1.188rem, 1.1rem + 0.44vw, 1.5rem);
+  --t-xl:  clamp(1.5rem, 1.3rem + 1vw, 2.125rem);
+  --t-2xl: clamp(2rem, 1.6rem + 2vw, 3.25rem);
+  --t-3xl: clamp(2.75rem, 1.9rem + 4.2vw, 5.5rem);
+  --t-4xl: clamp(3.75rem, 2.2rem + 7vw, 9rem);
 
-  /* — Motion — */
-  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
-  --dur: 320ms;
+  /* — La trame (8 px) — */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 16px;
+  --s-4: 24px;
+  --s-5: 40px;
+  --s-6: 64px;
+  --s-7: 96px;
+  --s-8: 144px;
+
+  /* — La mise en page — */
+  --shell: min(1120px, 100% - 48px);
+  --rail: 88px;
+
+  /* — Le mouvement —
+     Courbes fortes : les courbes natives de CSS manquent de
+     tenue. Rien au-dessus de 300 ms sur une interaction. */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-io:  cubic-bezier(0.77, 0, 0.175, 1);
+  --fast: 160ms;
+  --mid:  240ms;
 }
